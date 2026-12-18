@@ -3,8 +3,8 @@
 <p align="center">
   <a href="https://praveenkr.vercel.app">Website</a> •
   <a href="https://x.com/the_praveenkr">Twitter</a> •
-  <a href="https://linkedin.com/in/praveenkr7">LinkedIn</a> •
-  <a href="https://github.com/praveen-221">GitHub</a>
+  <a href="https://linkedin.com/in/praveenkr05">LinkedIn</a> •
+  <a href="https://github.com/praveenkr05">GitHub</a>
 </p>
 
 ## About
@@ -67,18 +67,18 @@ I'm a passionate Software Engineer with a Computer Science degree, dedicated to 
 ## GitHub Stats & Trophies
 
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=praveen-221">
-    <img src="https://komarev.com/ghpvc/?username=praveen-221&label=Profile%20views&ccolor=19b40e&style=plastic" alt="praveen-221's profile views" />
+  <a href="https://komarev.com/ghpvc/?username=praveenkr05">
+    <img src="https://komarev.com/ghpvc/?username=praveenkr05&label=Profile%20views&ccolor=19b40e&style=plastic" alt="praveenkr05's profile views" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/praveen-221">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=praveen-221&cache_seconds=7200&layout=compact&theme=dark&border_radius=10" alt="praveen-221's GitHub Stats" />
+  <a href="https://github.com/praveenkr05">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=praveenkr05&cache_seconds=7200&layout=compact&theme=dark&border_radius=10" alt="praveenkr05's GitHub Stats" />
   </a>
 </p>
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=praveen-221&theme=dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="'s GitHub Trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=praveenkr05&theme=dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="'s GitHub Trophies" />
 </p>
 
 <p align="center">
